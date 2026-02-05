@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daybreak Outbreak - FPS Zombie Survival</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="menu" class="overlay visible">
+      <div class="panel">
+        <h1>Daybreak Outbreak</h1>
+        <p>Wave-based first-person zombie survival.</p>
+        <ul>
+          <li>WASD: Move</li>
+          <li>Mouse: Look / Fire</li>
+          <li>Shift: Sprint</li>
+          <li>C: Crouch</li>
+          <li>Space: Jump</li>
+          <li>R: Reload</li>
+          <li>Right Click: Aim Down Sights</li>
+          <li>1-6: Switch Weapons (6 = Melee)</li>
+          <li>F: Interact / Pickup</li>
+        </ul>
+        <button id="startButton">Start Mission</button>
+      </div>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div id="topRow">
+        <div id="wave">Wave 1</div>
+        <div id="objective">Objective: Survive</div>
+        <div id="score">Score: 0</div>
+      </div>
+      <div id="crosshair"></div>
+      <div id="hitMarker" class="hidden">✦</div>
+      <div id="bottomRow">
+        <div id="healthArmor">
+          <div class="meter">
+            <span>Health</span>
+            <div class="bar"><div id="healthFill" class="fill health"></div></div>
+          </div>
+          <div class="meter">
+            <span>Armor</span>
+            <div class="bar"><div id="armorFill" class="fill armor"></div></div>
+          </div>
+        </div>
+        <div id="weaponInfo">
+          <div id="weaponName">Pistol</div>
+          <div id="ammo">12 / 84</div>
+          <div id="fireMode">SEMI</div>
+        </div>
+        <div id="upgrades">
+          <div>Credits: <span id="credits">0</span></div>
+          <div>Damage Lv: <span id="damageLevel">1</span></div>
+          <div>Press U to Upgrade (+25 dmg, cost 200)</div>
+        </div>
+      </div>
+      <div id="minimapWrap">
+        <canvas id="minimap" width="180" height="180"></canvas>
+      </div>
+      <div id="message"></div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
